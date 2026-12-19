@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.log
+*.spec
+.venv/
+build/
+dist/
+*.exe
+gta6_save_tool.py
+.env

@@ -1,0 +1,38 @@
+GTA6 PS5 → PC 存档转换器 — third-party notices
+==============================================
+
+This is an unofficial, non-commercial save conversion utility. It is not
+affiliated with, approved by, or endorsed by Rockstar Games, Take-Two
+Interactive, Sony, Microsoft, or the developers of any PC port.
+
+1. gta6_save_tool.py — alfizari/GTA-6-Save-decrypt
+   Source: https://github.com/alfizari/GTA-6-Save-decrypt
+   Pinned revision: ea3b8f4b83cd50c49c253016258994c5e912d7a9
+   Expected SHA-256 when fetched at runtime:
+   c3d68ab1112b276d2bb91ceab80ad757e29e5216860b111b9e23ed3574605be4
+   The upstream repository did not contain an explicit license file at the
+   time this build was made. It is NOT bundled with this application or its
+   public repository. At the user's request, the app may download it from the
+   linked upstream repository or accept a local copy, then verify the SHA-256
+   above. Use of that file is subject to the original author's terms.
+
+2. GTA 6 Save to Anything — Noamb15
+   Source: https://github.com/Noamb15/gta6-save-to-anything
+   License: MIT. Used as a reference for the Xbox/PC save layout and format
+   behavior. No source code from that project is required at runtime.
+
+3. ViceHex — spk-c
+   Source: https://github.com/spk-c/ViceHex
+   License: GPL-3.0. Used as a reference/validation source for PS5 JSAV to
+   Xbox/PC slot conversion behavior. No ViceHex source files are included.
+
+4. Everything For Gamer / Save Garage — NotHGM and contributors
+   The optional title/time lookup reads the local EFG bridge state at
+   127.0.0.1:8899 if it is already running. This app is not derived from EFG.
+
+5. Runtime libraries
+   Python, Tcl/Tk, cryptography, psutil, PyInstaller and their transitive
+   dependencies are distributed under their respective licenses.
+
+The GTA VI game assets and trademarks belong to their respective owners.
+No game files or save files are included in this package.
